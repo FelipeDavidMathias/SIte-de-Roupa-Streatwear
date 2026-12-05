@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clothes Are Life - loja de moda">
+    <title>CLOTHES ARE LIFE | Loja de Moda</title>
+
+    <!-- Arquivo responsável pela aparência do site -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fontes utilizadas no site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Aviso que aparece no topo da página -->
+    <div class="announcement">
+        FRETE GRÁTIS A PARTIR DE R$ 299 • 10% OFF NA PRIMEIRA COMPRA
+    </div>
+
+    <!-- Cabeçalho com o logo, menu e botão da sacola -->
+    <header>
+        <a class="logo" href="#inicio">CLOTHES <span>ARE</span> LIFE.</a>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#colecao">Coleção</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+            <a href="#colecao">Buscar</a>
+            <button class="cart-button" id="open-cart">
+                Sacola (<span id="cart-count">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Banner principal -->
+        <section class="hero" id="inicio">
+            <div class="hero-text">
+                <span class="eyebrow">Nova coleção</span>
+                <h1>Seu estilo.<br>Suas regras.</h1>
+                <p>Peças selecionadas para você expressar sua personalidade todos os dias.</p>
+                <a class="primary-button" href="#colecao">Conheça a coleção</a>
+            </div>
+        </section>
+
+        <!-- Área onde os produtos aparecem -->
+        <section class="section" id="colecao">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">Escolhas da temporada</span>
+                    <h2>Novidades para você</h2>
+                </div>
+                <p>Estilo sem esforço. Do seu jeito.</p>
+            </div>
+
+            <!-- Botões para filtrar os produtos -->
+            <div class="filters">
+                <button class="filter active" data-category="todos">Todos</button>
+                <button class="filter" data-category="blusas">Blusas</button>
+                <button class="filter" data-category="calcas">Calças</button>
+                <button class="filter" data-category="vestidos">Vestidos</button>
+            </div>
+
+            <!-- O JavaScript coloca os produtos dentro desta área -->
+            <div class="products" id="products"></div>
+        </section>
+
+        <!-- Apresentação da marca -->
+        <section class="story" id="sobre">
+            <div class="story-image"></div>
+            <div class="story-text">
+                <span class="eyebrow">Nossa essência</span>
+                <h2>Seu estilo.<br>Suas regras.</h2>
+                <p>
+                    A CLOTHES ARE LIFE nasceu para celebrar a liberdade de se expressar.
+                    Acreditamos que a moda fica ainda mais bonita quando combina com
+                    quem você é — sem regras, sem pressa, com autenticidade.
+                </p>
+                <a class="primary-button dark-button" href="#colecao">Conheça as peças</a>
+            </div>
+        </section>
+
+        <!-- Benefícios da loja -->
+        <section class="benefits">
+            <div class="benefit">
+                <div>✦</div>
+                <strong>ENVIO PARA TODO O BRASIL</strong>
+                <span>Seu pedido chega até você</span>
+            </div>
+            <div class="benefit">
+                <div>♡</div>
+                <strong>ESCOLHAS COM CARINHO</strong>
+                <span>Peças selecionadas para você</span>
+            </div>
+            <div class="benefit">
+                <div>↻</div>
+                <strong>COMPRA TRANQUILA</strong>
+                <span>Suporte para tirar suas dúvidas</span>
+            </div>
+        </section>
+
+        <!-- Formulário demonstrativo de e-mail -->
+        <section class="newsletter" id="contato">
+            <span class="eyebrow">Fique por dentro</span>
+            <h2>Novidades no seu e-mail.</h2>
+            <p>Cadastre-se para receber lançamentos e ofertas especiais.</p>
+
+            <form class="signup" id="newsletter-form">
+                <input type="email" id="newsletter-email" placeholder="Seu melhor e-mail" required>
+                <button type="submit">CADASTRAR</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a class="logo" href="#inicio">CLOTHES <span>ARE</span> LIFE.</a>
+                <p>Moda para expressar quem você é. Encontre suas próximas peças favoritas.</p>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <strong>EXPLORE</strong>
+                    <a href="#inicio">Início</a>
+                    <a href="#colecao">Coleção</a>
+                    <a href="#sobre">Nossa história</a>
+                </div>
+                <div>
+                    <strong>AJUDA</strong>
+                    <a href="#contato">Fale conosco</a>
+                    <a href="#contato">Trocas e devoluções</a>
+                    <a href="#contato">Entrega</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <span>© 2026 CLOTHES ARE LIFE. Todos os direitos reservados.</span>
+            <span>Feito para celebrar seu estilo.</span>
+        </div>
+    </footer>
+
+    <!-- Fundo escuro que aparece quando o carrinho abre -->
+    <div class="modal-background" id="modal-background"></div>
+
+    <!-- Aba lateral da sacola de compras -->
+    <aside class="cart-panel" id="cart-panel">
+        <div class="panel-heading">
+            <h2>Minha sacola</h2>
+            <button class="close-button" id="close-cart" aria-label="Fechar">×</button>
+        </div>
+
+        <!-- Os itens adicionados aparecem aqui -->
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-bottom">
+            <div class="total-line">
+                <strong>Total</strong>
+                <strong id="cart-total">R$ 0,00</strong>
+            </div>
+            <button class="checkout-button" id="go-checkout">Finalizar compra</button>
+        </div>
+    </aside>
+
+    <!-- Janela de finalização da compra -->
+    <section class="checkout-modal" id="checkout-modal">
+        <div class="panel-heading">
+            <h2>Finalizar compra</h2>
+            <button class="close-button" id="close-checkout" aria-label="Fechar">×</button>
+        </div>
+
+        <form id="checkout-form">
+            <label for="customer-name">Nome completo</label>
+            <input type="text" id="customer-name" placeholder="Digite seu nome" required>
+
+            <label for="customer-email">E-mail</label>
+            <input type="email" id="customer-email" placeholder="Digite seu e-mail" required>
+
+            <label for="customer-address">Endereço de entrega</label>
+            <input type="text" id="customer-address" placeholder="Rua, número e bairro" required>
+
+            <label for="payment-method">Forma de pagamento</label>
+            <select id="payment-method" required>
+                <option value="">Selecione uma opção</option>
+                <option value="Pix">Pix</option>
+                <option value="Cartão">Cartão</option>
+                <option value="Boleto">Boleto</option>
+            </select>
+
+            <div class="checkout-total">
+                Total do pedido: <strong id="checkout-total">R$ 0,00</strong>
+            </div>
+
+            <button class="checkout-button" type="submit">Confirmar pedido</button>
+            <p class="small-note">Demonstração acadêmica: nenhum pagamento real será realizado.</p>
+        </form>
+    </section>
+
+    <!-- Janela que confirma que o pedido foi concluído -->
+    <section class="success-modal" id="success-modal">
+        <div class="success-icon">✓</div>
+        <h2>Pedido confirmado!</h2>
+        <p id="success-message">Seu pedido de demonstração foi registrado.</p>
+        <button class="checkout-button" id="finish-button">Voltar à loja</button>
+    </section>
+
+    <!-- Mensagem rápida que aparece na tela -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Arquivo que controla as funcionalidades -->
+    <script src="script.js"></script>
+</body>
+</html>

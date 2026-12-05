@@ -1,0 +1,16 @@
+Verso: CLOTHES ARE LIFE - TCC
+
+TCC feito para escola estadual emilia de paiva meira.
+
+Este projeto levou 5 meses para ficar completo, e teve como objetivo
+fazer um site de roupas no estilo streatwear, para um público mais jovem.
+
+Todos os botões funcionam da forma correta com uma responsividade funcional
+em celulares e computadores 1920x1080.
+
+TCC feito por:
+
+Felipe David Mathias: Código, lógica de programação e estilização.
+Mariana Morais Cardoso: Criação dos slides e ideias principais para visuais.
+Gustavo Rodrigues Ferreira: Apresentação.
+Vinicius Vilela: Apresentação.
